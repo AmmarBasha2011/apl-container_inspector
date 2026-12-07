@@ -1,0 +1,20 @@
+{
+  "name": "container_inspector",
+  "package": "container-inspector",
+  "version": "1.0.0",
+  "title": "مكتبة container_inspector — مكتبة container_inspector للغة APL للغة APL",
+  "description": "مكتبة container_inspector للغة APL. كلمات عربية للغة APL تلف حزمة container_inspector.",
+  "entry": "container_inspector_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "container-inspector"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "container_inspector"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-container_inspector"
+}
