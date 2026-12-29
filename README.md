@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة container_inspector للغة APL
 
 مكتبة container_inspector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `container_inspector`.
